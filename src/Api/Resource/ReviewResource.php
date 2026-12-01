@@ -4,13 +4,13 @@ namespace ErnestDefoe\Steward\Api\Resource;
 
 use Carbon\Carbon;
 use ErnestDefoe\Steward\Model\Review;
-use Flarum\Discussion\Discussion;
-use Flarum\Http\SlugManager;
-use Flarum\Http\UrlGenerator;
 use Flarum\Api\Context;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;
 use Flarum\Api\Schema;
+use Flarum\Discussion\Discussion;
+use Flarum\Http\SlugManager;
+use Flarum\Http\UrlGenerator;
 use Illuminate\Database\Eloquent\Builder;
 use Tobyz\JsonApiServer\Context as BaseContext;
 use Tobyz\JsonApiServer\Pagination\OffsetPagination;
