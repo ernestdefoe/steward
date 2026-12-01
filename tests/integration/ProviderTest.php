@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\integration;
+namespace ErnestDefoe\Steward\Tests\integration;
 
-use Ernestdefoe\Steward\Answers\HostedRetrieval;
-use Ernestdefoe\Steward\Answers\LocalRetrieval;
-use Ernestdefoe\Steward\Answers\RetrievalProvider;
+use ErnestDefoe\Steward\Answers\HostedRetrieval;
+use ErnestDefoe\Steward\Answers\LocalRetrieval;
+use ErnestDefoe\Steward\Answers\RetrievalProvider;
 use Flarum\Testing\integration\TestCase;
 use GuzzleHttp\Client;
 use PHPUnit\Framework\Attributes\Test;

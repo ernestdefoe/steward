@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Answers;
+namespace ErnestDefoe\Steward\Answers;
 
 /**
  * What retrieval found, and whether it is worth answering from.

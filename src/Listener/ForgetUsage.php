@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Steward\Listener;
+namespace ErnestDefoe\Steward\Listener;
 
-use Ernestdefoe\Steward\Job\RefreshUsage;
+use ErnestDefoe\Steward\Job\RefreshUsage;
 use Flarum\Settings\Event\Saved;
 use Illuminate\Contracts\Cache\Repository as Cache;
 

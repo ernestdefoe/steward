@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Relay;
+namespace ErnestDefoe\Steward\Relay;
 
 use RuntimeException;
 

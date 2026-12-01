@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Model;
+namespace ErnestDefoe\Steward\Model;
 
 use Flarum\Database\AbstractModel;
 use Flarum\Database\ScopeVisibilityTrait;

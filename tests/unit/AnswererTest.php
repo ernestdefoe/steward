@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\unit;
+namespace ErnestDefoe\Steward\Tests\unit;
 
-use Ernestdefoe\Steward\Answers\Answerer;
-use Ernestdefoe\Steward\Answers\Passage;
-use Ernestdefoe\Steward\Answers\Retrieval;
-use Ernestdefoe\Steward\Relay\RelayClient;
-use Ernestdefoe\Steward\Relay\RelayException;
+use ErnestDefoe\Steward\Answers\Answerer;
+use ErnestDefoe\Steward\Answers\Passage;
+use ErnestDefoe\Steward\Answers\Retrieval;
+use ErnestDefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Relay\RelayException;
 use PHPUnit\Framework\TestCase;
 
 class AnswererTest extends TestCase

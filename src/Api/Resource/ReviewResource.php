@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Api\Resource;
+namespace ErnestDefoe\Steward\Api\Resource;
 
 use Carbon\Carbon;
-use Ernestdefoe\Steward\Model\Review;
+use ErnestDefoe\Steward\Model\Review;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\SlugManager;
 use Flarum\Http\UrlGenerator;

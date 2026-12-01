@@ -1,11 +1,11 @@
 <?php
 
-use Ernestdefoe\Steward\Access\ScopeReviewVisibility;
-use Ernestdefoe\Steward\Api;
-use Ernestdefoe\Steward\Console;
-use Ernestdefoe\Steward\Listener;
-use Ernestdefoe\Steward\Model\Review;
-use Ernestdefoe\Steward\StewardServiceProvider;
+use ErnestDefoe\Steward\Access\ScopeReviewVisibility;
+use ErnestDefoe\Steward\Api;
+use ErnestDefoe\Steward\Console;
+use ErnestDefoe\Steward\Listener;
+use ErnestDefoe\Steward\Model\Review;
+use ErnestDefoe\Steward\StewardServiceProvider;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Approval\Event\PostWasApproved;
 use Flarum\Extend;

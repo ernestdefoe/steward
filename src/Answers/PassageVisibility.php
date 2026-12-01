@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Answers;
+namespace ErnestDefoe\Steward\Answers;
 
 use Flarum\Post\Post;
 use Flarum\User\User;

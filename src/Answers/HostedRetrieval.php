@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Answers;
+namespace ErnestDefoe\Steward\Answers;
 
 /**
  * Hosted mode: the index lives on our infrastructure, so the relay retrieves

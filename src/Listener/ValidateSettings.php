@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Listener;
+namespace ErnestDefoe\Steward\Listener;
 
 use Flarum\Foundation\ValidationException;
 use Flarum\Locale\TranslatorInterface;

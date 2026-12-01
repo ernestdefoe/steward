@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\integration\api;
+namespace ErnestDefoe\Steward\Tests\integration\api;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;
@@ -198,7 +198,7 @@ class ReviewsTest extends TestCase
     #[Test]
     public function usage_is_fetched_on_the_queue_and_kept_for_a_while()
     {
-        $relay = new class extends \Ernestdefoe\Steward\Relay\RelayClient {
+        $relay = new class extends \ErnestDefoe\Steward\Relay\RelayClient {
             public int $calls = 0;
 
             public function __construct()
@@ -218,7 +218,7 @@ class ReviewsTest extends TestCase
             }
         };
         $container = $this->app()->getContainer();
-        $container->instance(\Ernestdefoe\Steward\Relay\RelayClient::class, $relay);
+        $container->instance(\ErnestDefoe\Steward\Relay\RelayClient::class, $relay);
         $container->make(\Illuminate\Contracts\Cache\Repository::class)->flush();
 
         $usage = fn () => json_decode((string) $this->send($this->request('GET', '/api/steward/usage', ['authenticatedAs' => 1]))->getBody(), true);

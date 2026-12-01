@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Steward\Console;
+namespace ErnestDefoe\Steward\Console;
 
-use Ernestdefoe\Steward\Job\IndexPosts;
+use ErnestDefoe\Steward\Job\IndexPosts;
 use Flarum\Console\AbstractCommand;
 use Flarum\Post\CommentPost;
 use Flarum\User\Guest;

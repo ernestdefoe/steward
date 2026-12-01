@@ -1,14 +1,14 @@
 <?php
 
-namespace Ernestdefoe\Steward;
+namespace ErnestDefoe\Steward;
 
-use Ernestdefoe\Steward\Answers\Answerer;
-use Ernestdefoe\Steward\Answers\HostedRetrieval;
-use Ernestdefoe\Steward\Answers\LocalRetrieval;
-use Ernestdefoe\Steward\Answers\RetrievalProvider;
-use Ernestdefoe\Steward\Moderation\PreFilter;
-use Ernestdefoe\Steward\Moderation\Screener;
-use Ernestdefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Answers\Answerer;
+use ErnestDefoe\Steward\Answers\HostedRetrieval;
+use ErnestDefoe\Steward\Answers\LocalRetrieval;
+use ErnestDefoe\Steward\Answers\RetrievalProvider;
+use ErnestDefoe\Steward\Moderation\PreFilter;
+use ErnestDefoe\Steward\Moderation\Screener;
+use ErnestDefoe\Steward\Relay\RelayClient;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\Foundation\Config;
 use Flarum\Locale\TranslatorInterface;

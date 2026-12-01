@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Answers;
+namespace ErnestDefoe\Steward\Answers;
 
 /**
  * Where the passages behind an answer come from.

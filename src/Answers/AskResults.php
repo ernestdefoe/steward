@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Answers;
+namespace ErnestDefoe\Steward\Answers;
 
 use Flarum\User\User;
 use Illuminate\Contracts\Cache\Repository as Cache;

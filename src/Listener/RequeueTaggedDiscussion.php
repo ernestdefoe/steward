@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Steward\Listener;
+namespace ErnestDefoe\Steward\Listener;
 
-use Ernestdefoe\Steward\Index\Requeue;
+use ErnestDefoe\Steward\Index\Requeue;
 use Flarum\Tags\Event\DiscussionWasTagged;
 
 /**

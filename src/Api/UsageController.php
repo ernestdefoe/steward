@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Api;
+namespace ErnestDefoe\Steward\Api;
 
-use Ernestdefoe\Steward\Job\RefreshUsage;
-use Ernestdefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Job\RefreshUsage;
+use ErnestDefoe\Steward\Relay\RelayClient;
 use Flarum\Http\RequestUtil;
 use Flarum\Locale\TranslatorInterface;
 use Illuminate\Contracts\Cache\Repository as Cache;

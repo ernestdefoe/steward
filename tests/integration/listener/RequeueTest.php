@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\integration\listener;
+namespace ErnestDefoe\Steward\Tests\integration\listener;
 
 use Carbon\Carbon;
-use Ernestdefoe\Steward\Job\IndexPosts;
+use ErnestDefoe\Steward\Job\IndexPosts;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Tags\Event\DiscussionWasTagged;

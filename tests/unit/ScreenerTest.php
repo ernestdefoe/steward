@@ -1,12 +1,12 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\unit;
+namespace ErnestDefoe\Steward\Tests\unit;
 
-use Ernestdefoe\Steward\Moderation\Decision;
-use Ernestdefoe\Steward\Moderation\PreFilter;
-use Ernestdefoe\Steward\Moderation\Screener;
-use Ernestdefoe\Steward\Relay\RelayClient;
-use Ernestdefoe\Steward\Relay\RelayException;
+use ErnestDefoe\Steward\Moderation\Decision;
+use ErnestDefoe\Steward\Moderation\PreFilter;
+use ErnestDefoe\Steward\Moderation\Screener;
+use ErnestDefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Relay\RelayException;
 use PHPUnit\Framework\TestCase;
 use Psr\Log\NullLogger;
 

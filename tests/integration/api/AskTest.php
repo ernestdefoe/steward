@@ -1,13 +1,13 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\integration\api;
+namespace ErnestDefoe\Steward\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Steward\Answers\Answerer;
-use Ernestdefoe\Steward\Answers\Passage;
-use Ernestdefoe\Steward\Answers\Retrieval;
-use Ernestdefoe\Steward\Answers\RetrievalProvider;
-use Ernestdefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Answers\Answerer;
+use ErnestDefoe\Steward\Answers\Passage;
+use ErnestDefoe\Steward\Answers\Retrieval;
+use ErnestDefoe\Steward\Answers\RetrievalProvider;
+use ErnestDefoe\Steward\Relay\RelayClient;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
@@ -81,7 +81,7 @@ class AskTest extends TestCase
     private function fakeHosted(): void
     {
         $container = $this->app()->getContainer();
-        $container->instance(RetrievalProvider::class, new \Ernestdefoe\Steward\Answers\HostedRetrieval(0.7));
+        $container->instance(RetrievalProvider::class, new \ErnestDefoe\Steward\Answers\HostedRetrieval(0.7));
 
         $relay = new class extends RelayClient {
             public function __construct()

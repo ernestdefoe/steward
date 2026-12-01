@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Access;
+namespace ErnestDefoe\Steward\Access;
 
 use Flarum\User\User;
 use Illuminate\Database\Eloquent\Builder;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Moderation;
+namespace ErnestDefoe\Steward\Moderation;
 
 /**
  * What the pre-filter decided about one post.

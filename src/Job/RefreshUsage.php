@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Job;
+namespace ErnestDefoe\Steward\Job;
 
-use Ernestdefoe\Steward\Relay\RelayClient;
-use Ernestdefoe\Steward\Relay\RelayException;
+use ErnestDefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Relay\RelayException;
 use Flarum\Queue\AbstractJob;
 use Illuminate\Contracts\Cache\Repository as Cache;
 

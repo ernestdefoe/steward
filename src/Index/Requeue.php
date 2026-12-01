@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Steward\Index;
+namespace ErnestDefoe\Steward\Index;
 
-use Ernestdefoe\Steward\Job\IndexPosts;
+use ErnestDefoe\Steward\Job\IndexPosts;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\CommentPost;
 use Flarum\Settings\SettingsRepositoryInterface;

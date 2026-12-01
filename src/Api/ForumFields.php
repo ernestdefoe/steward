@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Api;
+namespace ErnestDefoe\Steward\Api;
 
 use Flarum\Api\Context;
 use Flarum\Api\Schema;

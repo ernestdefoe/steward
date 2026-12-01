@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Listener;
+namespace ErnestDefoe\Steward\Listener;
 
-use Ernestdefoe\Steward\Index\Requeue;
-use Ernestdefoe\Steward\Job\ScreenPost;
+use ErnestDefoe\Steward\Index\Requeue;
+use ErnestDefoe\Steward\Job\ScreenPost;
 use Flarum\Discussion\Discussion;
 use Flarum\Discussion\Event\Deleting as DiscussionDeleting;
 use Flarum\Post\Event\Deleted;

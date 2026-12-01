@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\unit;
+namespace ErnestDefoe\Steward\Tests\unit;
 
-use Ernestdefoe\Steward\Answers\Passage;
-use Ernestdefoe\Steward\Answers\PassageVisibility;
-use Ernestdefoe\Steward\Answers\Retrieval;
+use ErnestDefoe\Steward\Answers\Passage;
+use ErnestDefoe\Steward\Answers\PassageVisibility;
+use ErnestDefoe\Steward\Answers\Retrieval;
 use PHPUnit\Framework\TestCase;
 
 /**

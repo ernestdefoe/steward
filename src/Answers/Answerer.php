@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Answers;
+namespace ErnestDefoe\Steward\Answers;
 
-use Ernestdefoe\Steward\Relay\RelayClient;
-use Ernestdefoe\Steward\Relay\RelayException;
+use ErnestDefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Relay\RelayException;
 
 /**
  * Turns a question plus retrieved passages into an answer, or into an honest

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Index;
+namespace ErnestDefoe\Steward\Index;
 
-use Ernestdefoe\Steward\Relay\RelayClient;
-use Ernestdefoe\Steward\Relay\RelayException;
+use ErnestDefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Relay\RelayException;
 use Flarum\Discussion\Discussion;
 use Flarum\Http\SlugManager;
 use Flarum\Http\UrlGenerator;

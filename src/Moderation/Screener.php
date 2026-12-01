@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Moderation;
+namespace ErnestDefoe\Steward\Moderation;
 
-use Ernestdefoe\Steward\Relay\RelayClient;
-use Ernestdefoe\Steward\Relay\RelayException;
+use ErnestDefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Relay\RelayException;
 use Psr\Log\LoggerInterface;
 use Symfony\Contracts\Translation\TranslatorInterface;
 

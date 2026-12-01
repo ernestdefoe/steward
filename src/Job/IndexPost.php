@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Job;
+namespace ErnestDefoe\Steward\Job;
 
-use Ernestdefoe\Steward\Index\Indexer;
-use Ernestdefoe\Steward\Relay\RelayException;
+use ErnestDefoe\Steward\Index\Indexer;
+use ErnestDefoe\Steward\Relay\RelayException;
 use Flarum\Queue\AbstractJob;
 use Psr\Log\LoggerInterface;
 

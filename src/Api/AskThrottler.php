@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Api;
+namespace ErnestDefoe\Steward\Api;
 
 use Flarum\Http\RequestUtil;
 use Illuminate\Contracts\Cache\Repository as Cache;

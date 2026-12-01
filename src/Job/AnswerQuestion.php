@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Job;
+namespace ErnestDefoe\Steward\Job;
 
-use Ernestdefoe\Steward\Answers\Asker;
-use Ernestdefoe\Steward\Answers\AskResults;
+use ErnestDefoe\Steward\Answers\Asker;
+use ErnestDefoe\Steward\Answers\AskResults;
 use Flarum\Queue\AbstractJob;
 use Flarum\User\User;
 use Psr\Log\LoggerInterface;

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\unit;
+namespace ErnestDefoe\Steward\Tests\unit;
 
-use Ernestdefoe\Steward\Moderation\PreFilter;
-use Ernestdefoe\Steward\Moderation\Verdict;
+use ErnestDefoe\Steward\Moderation\PreFilter;
+use ErnestDefoe\Steward\Moderation\Verdict;
 use PHPUnit\Framework\TestCase;
 
 class PreFilterTest extends TestCase

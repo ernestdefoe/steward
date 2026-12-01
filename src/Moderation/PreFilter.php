@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Moderation;
+namespace ErnestDefoe\Steward\Moderation;
 
 use Symfony\Contracts\Translation\TranslatorInterface;
 

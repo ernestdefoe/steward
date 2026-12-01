@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Steward\Api\Resource;
+namespace ErnestDefoe\Steward\Api\Resource;
 
-use Ernestdefoe\Steward\Answers\AskResults;
-use Ernestdefoe\Steward\Answers\Question;
-use Ernestdefoe\Steward\Job\AnswerQuestion;
+use ErnestDefoe\Steward\Answers\AskResults;
+use ErnestDefoe\Steward\Answers\Question;
+use ErnestDefoe\Steward\Job\AnswerQuestion;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractResource;
 use Flarum\Api\Resource\Contracts\Creatable;

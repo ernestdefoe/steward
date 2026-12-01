@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Moderation;
+namespace ErnestDefoe\Steward\Moderation;
 
 /**
  * What actually happens to a post.

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Steward\Console;
+namespace ErnestDefoe\Steward\Console;
 
-use Ernestdefoe\Steward\Job\IndexPosts;
-use Ernestdefoe\Steward\Relay\RelayClient;
+use ErnestDefoe\Steward\Job\IndexPosts;
+use ErnestDefoe\Steward\Relay\RelayClient;
 use Flarum\Console\AbstractCommand;
 use Flarum\Post\CommentPost;
 use Flarum\Settings\SettingsRepositoryInterface;

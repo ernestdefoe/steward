@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Steward\Job;
+namespace ErnestDefoe\Steward\Job;
 
 use Carbon\Carbon;
-use Ernestdefoe\Steward\Model\Review;
-use Ernestdefoe\Steward\Moderation\Decision;
-use Ernestdefoe\Steward\Moderation\Screener;
+use ErnestDefoe\Steward\Model\Review;
+use ErnestDefoe\Steward\Moderation\Decision;
+use ErnestDefoe\Steward\Moderation\Screener;
 use Flarum\Post\CommentPost;
 use Flarum\Queue\AbstractJob;
 use Flarum\User\User;

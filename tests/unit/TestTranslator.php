@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\unit;
+namespace ErnestDefoe\Steward\Tests\unit;
 
 use Symfony\Component\Translation\Loader\YamlFileLoader;
 use Symfony\Component\Translation\Translator;

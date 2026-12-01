@@ -1,11 +1,11 @@
 <?php
 
-namespace Ernestdefoe\Steward\Tests\integration\console;
+namespace ErnestDefoe\Steward\Tests\integration\console;
 
 use Carbon\Carbon;
-use Ernestdefoe\Steward\Console\IndexCommand;
-use Ernestdefoe\Steward\Index\Indexer;
-use Ernestdefoe\Steward\Job\IndexPosts;
+use ErnestDefoe\Steward\Console\IndexCommand;
+use ErnestDefoe\Steward\Index\Indexer;
+use ErnestDefoe\Steward\Job\IndexPosts;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\Post;
 use Flarum\Settings\SettingsRepositoryInterface;
@@ -92,7 +92,7 @@ class IndexCommandTest extends ConsoleTestCase
     #[Test]
     public function a_job_queued_by_the_old_version_is_still_handled()
     {
-        $relay = new class extends \Ernestdefoe\Steward\Relay\RelayClient {
+        $relay = new class extends \ErnestDefoe\Steward\Relay\RelayClient {
             public array $sent = [];
 
             public function __construct()
@@ -112,10 +112,10 @@ class IndexCommandTest extends ConsoleTestCase
             }
         };
         $container = $this->app()->getContainer();
-        $container->instance(\Ernestdefoe\Steward\Relay\RelayClient::class, $relay);
+        $container->instance(\ErnestDefoe\Steward\Relay\RelayClient::class, $relay);
 
         // As it sat in the queue before 1.3: serialized with its private properties.
-        $job = unserialize(serialize(new \Ernestdefoe\Steward\Job\IndexPost(3, withdraw: true)));
+        $job = unserialize(serialize(new \ErnestDefoe\Steward\Job\IndexPost(3, withdraw: true)));
         $container->call([$job, 'handle']);
 
         $this->assertSame([['postId' => 3, 'deleted' => true]], $relay->sent);
@@ -124,7 +124,7 @@ class IndexCommandTest extends ConsoleTestCase
     #[Test]
     public function an_event_post_is_never_sent_as_content()
     {
-        $relay = new class extends \Ernestdefoe\Steward\Relay\RelayClient {
+        $relay = new class extends \ErnestDefoe\Steward\Relay\RelayClient {
             public array $sent = [];
 
             public function __construct()

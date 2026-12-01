@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Steward\Answers;
+namespace ErnestDefoe\Steward\Answers;
 
 use GuzzleHttp\Client;
 use Psr\Log\LoggerInterface;
