@@ -8,7 +8,7 @@ Distinct from **AI Helper**, which stays bring-your-own-key for people who want
 to run their own model. Steward is sold as capacity through the client area and
 adds moderation.
 
-![The Ask this forum page: a question box answered from discussions and documentation already on the site](screenshots/ask.png)
+![The Ask this forum page: a question box answered from discussions already on the site](screenshots/ask.png)
 
 ---
 
@@ -25,9 +25,10 @@ When nothing on the forum answers the question it says so. It does not reach out
 to the wider internet, and it does not invent something plausible to fill the
 gap. An answer you cannot trace back to a real post is worse than no answer.
 
-Retrieval runs against your forum's own search, or — on plans that include it —
-against a hosted semantic index, so answers are found by meaning rather than
-keyword overlap.
+Retrieval runs on a hosted semantic index of your forum's public posts (on plans
+that include it), or on [your own OpenSearch](#running-your-own-opensearch),
+which can hold documentation alongside your posts. Both search by meaning
+rather than keyword overlap.
 
 Members ask at `/ask`.
 
@@ -105,11 +106,12 @@ Your usage panel sits at the top of the same page once the key is in.
 
 ```bash
 composer require ernestdefoe/steward
-php flarum migrate
+php flarum extension:enable ernestdefoe-steward
 php flarum cache:clear
 ```
 
-Enable it, then paste your site key into its settings. The key is bound to one
+Enabling runs Steward's migrations; you can enable it in the admin panel
+instead of with the command. Then paste your site key into its settings. The key is bound to one
 domain and re-checked on every request, so it cannot be used anywhere else.
 
 New, edited and restored posts are indexed as they happen. To make the posts
